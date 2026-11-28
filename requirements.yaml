@@ -1,0 +1,26 @@
+name: chemfun
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - loguru
+  - numpy
+  - scipy
+  - chempy
+  - pyyaml
+  - yaml
+    #Dev related
+  - coverage
+  - mypy
+  - pip
+  - pyinstrument
+  - pytest
+  - pytest-cov
+  - pytest-json-report
+  - pytest-mock
+  - pytest-xdist
+  - ruff
+  - setuptools
+  - pip:
+    - types-pyyaml
+    - types-networkx
